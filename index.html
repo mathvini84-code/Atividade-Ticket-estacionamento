@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Virtual</title>
+    <link rel="stylesheet" href="Estilos/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="leftContainer">
+            <span class="brandLogo">Z</span>
+            <div class="brandText">
+                <span class="brandTitle">ZapPark</span>
+                <span class="brandSub">Parquímetro virtual</span>
+                <div class="floater">
+                    <span class="floaterText">Sistema de cobrança inteligente</span>
+                </div>
+                <div class="informationHeading">
+                    <span class="informationTitle">Estacione com segurança e com o preço justo.</span>
+                    <span class="informationSub">Informe o valor que irá pagar para calcularmos o tempo liberado e seu troco!</span>
+                </div>
+            </div>
+        </div>
+        <div class="rightContainer">
+                <div class="calculatorHeading">
+                    <span class="headingText">Calcular a permanência</span>
+                    <span class="headingSub">Escolha o valor desejado e veja o tempo permitido!</span>
+                </div>
+                <div class="prePlans">
+                    <button type="button" class="planCard">
+                        <div class="buttonContent">
+                        <span class="planTitle">Plano básico</span>
+                        <strong class="planValue">R$ 1,00</strong>
+                        <span class="planTime">30 minutos</span>
+                        </div>
+                    </button>
+                    <button type="button" class="planCard">
+                        <div class="buttonContent">
+                        <span class="planTitle">Plano médio</span>
+                        <strong class="planValue">R$ 1,75</strong>
+                        <span class="planTime">60 minutos</span>
+                        </div>
+                    </button>
+                    <button type="button" class="planCard" aria-current="true">
+                        <div class="buttonContent">
+                        <span class="planTitle">Plano máximo</span>
+                        <strong class="planValue">R$ 3,00</strong>
+                        <span class="planTime">120 minutos</span>
+                        </div>
+                    </button>
+                </div>
+                <div class="customValueArea">
+                    <span class="insertValue">Insira o valor desejado</span>
+                    <div class="inputWrapper">
+                        <div class="currencyBadge">R$</div>
+                        <input type="text" id="value" class="realInput" placeholder="Insira o valor desejado!">
+                    </div>
+                    <div class="calculateButton">
+                    <button type="button" class="calculateCustom">
+                        <span class="buttonText">Calcular tempo e troco</span>
+                    </button>
+                    </div>
+                    <div class="calculatorResult">
+                        <span class="resultText">Digite um valor para iniciar uma simulação.</span>
+                    </div>
+                </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
