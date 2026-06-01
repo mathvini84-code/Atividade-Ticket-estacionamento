@@ -2,8 +2,8 @@
 
 const planoCards = document.querySelectorAll('.planCard');
 const inputReal = document.getElementById('value');
-const botaoCalcular = document.querySelector('calculateCustom');
-const areaResultado = document.querySelector('resultText');
+const botaoCalcular = document.querySelector('.calculateCustom');
+const areaResultado = document.querySelector('.resultText');
 
 //função principal de calculo de tempo e troco
 
@@ -38,7 +38,7 @@ function executarSimulacao() {
 
     //atualiza a área do resultado
     if(valorTroco > 0) {
-        areaResultado.innerHTML = `Tempo liberado: <strong>${minutosAdquiridos} minutos.</strong><br>Seu troco: ${trocoEmMoeda}</strong>`;
+        areaResultado.innerHTML = `Tempo liberado: <strong>${minutosAdquiridos} minutos.</strong><br>Seu troco: ${trocoEmMoeda}`;
     }   else {
         areaResultado.innerHTML = `Tempo liberado: <strong>${minutosAdquiridos} minutos.</strong>`;
     }
@@ -49,7 +49,7 @@ function executarSimulacao() {
 planoCards.forEach(card => {
     card.addEventListener('click', () => {
         //remover o estado ativo de um botão
-        planoCards.foreach(c => {
+        planoCards.forEach(c => {
             c.classList.remove('selectedPlan');
             c.removeAttribute('aria-current');
         });
