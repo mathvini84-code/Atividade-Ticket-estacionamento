@@ -10,7 +10,7 @@
 :root {
     --bg: #181855;
     --lftSide: #4230e9;
-    --rhtSide: #aaa9a9;
+    --rhtSide: #b8b8b8;
     --lftText: #ffffff;
     --rhtText: #000000;
     --border: #202075;
@@ -196,6 +196,11 @@ body {
     color: var(--rhtText);
     font-size: 13px;
     margin: 10px 0 10px 0;
+}
+
+.planCard.selectedPlan {
+    background-color: rgb(138, 136, 136);
+    box-shadow: 0 8px 20px rgba(4, 29, 36, 0.3);
 }
 
 .customValueArea {
