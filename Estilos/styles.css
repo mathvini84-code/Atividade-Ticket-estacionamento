@@ -1,0 +1,273 @@
+/* CSS reset */ 
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variaveis */
+
+:root {
+    --bg: #181855;
+    --lftSide: #4230e9;
+    --rhtSide: #aaa9a9;
+    --lftText: #ffffff;
+    --rhtText: #000000;
+    --border: #202075;
+    --font: 'Roboto', sans-serif;
+    --shadow: 0 8px 32px rgba(0,0,0,0.6);
+    --fontHeadings: "Arial Black", "Arial Bold";
+}
+
+/* Base do site */ 
+
+body {
+    background: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    font-family: var(--font);
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    margin: 5px 120px 5px 120px;
+    box-shadow: var(--shadow),
+    inset 0 1px 0 rgba(255,255,255,0.155);
+    border-radius: 35px;
+    border: 2px solid #000000;
+}
+
+/* Containers --esquerdo-- */
+
+.leftContainer {
+    background: var(--lftSide);
+    display: flex;
+    justify-content: flex-end;
+    overflow: hidden;
+    position: relative;
+    width: 60%;
+    border-top-left-radius: 35px;
+    border-bottom-left-radius: 35px;
+}
+
+.brandLogo {
+    color: var(--lftText);
+    margin: 32px 10px 0px 25px;
+    font-weight: bold;
+    font-size: large;
+    font-family: 'Arial Black';
+    background: linear-gradient(45deg, rgb(24, 41, 197), rgb(32, 57, 141), rgb(20, 19, 59));
+    border-radius: 15px;
+    width: 75px;
+    height: 35px;
+    text-align: center;
+    padding-top: 0.75vh;
+    border: 1px solid #000000;
+    box-shadow: var(--shadow),
+    inset 0 1px 0 rgb(0,0,0,0.6);
+}
+
+.brandText {
+    display: flex;
+    flex-direction: column;
+    color:var(--lftText);
+    gap: 3px;
+}
+
+.brandTitle {
+    font-size: xx-large;
+    margin: 27px 0 0px 2px;
+    font-weight: bold;
+    font-family: var(--fontHeadings);
+}
+
+.brandSub{
+    font-size: smaller;
+    margin: 3px 0 10px 2px;
+}
+ 
+.floater {
+    font-size: 12px;
+    background: #2b17dd94;
+    height: 12,5px;
+    width: 220px;
+    padding: 3px 0 3px 0;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin: 10px 0 25px 0;
+    font-weight: bold;
+ }
+
+ .informationHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 19px;
+ }
+
+ .informationTitle {
+    font-family: var(--fontHeadings);
+    font-size: xxx-large;
+    letter-spacing: -0.65vh;
+ }
+
+ .informationSub {
+    font-family: var(--font);
+    text-align: left;
+    font-size: 17px;
+    padding: 10px 45px 25px 0;
+ }
+
+ /* Container --Direito-- */
+
+ .rightContainer {
+    background: var(--rhtSide);
+    color: var(--rhtText);
+    justify-content: flex-start;
+    text-align: center;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    border-top-right-radius: 35px;
+    border-bottom-right-radius: 35px;
+}
+
+.headingText {
+    display: flex;
+    margin: 30px 0 2px 15px;
+    font-family: var(--fontHeadings);
+    font-size: 22px;
+    letter-spacing: -0.6px;
+    text-align: left;
+}
+
+.headingSub {
+    display:flex;
+    margin: 0px 0px 10px 18px;
+    letter-spacing: -0.45px;
+}
+
+.prePlans {
+    display: flex;
+    gap: 10px;
+}
+
+.planCard {
+    background: #d1cfcf;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    margin: 10px 20px 10px 20px;
+    width: 130px;
+    height: 100px;
+}
+
+.planCard:hover {
+    background: rgb(138, 136, 136);
+}
+
+.buttonContent {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.planTitle {
+    color: var(--rhtText);
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.planValue {
+    color: var(--rhtText);
+    font-size: 14px;
+    margin: 3px 0 3px 0;
+}
+
+.planTime {
+    color: var(--rhtText);
+    font-size: 13px;
+    margin: 10px 0 10px 0;
+}
+
+.customValueArea {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    gap: 10px;
+}
+
+.insertValue {
+    font-size: large;
+    font-family: var(--fontHeadings);
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    background-color: #f1f6f7;
+    border-radius: 18px;
+    padding: 8px 16px;
+    width: 100%;
+}
+
+.currencyBadge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #041d24;
+    color: #ffb834;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 12px;
+    user-select: none;
+}
+
+.realInput {
+    border: none;
+    background: transparent;
+    outline: none;
+    color: #000000;
+    font-size: 26px;
+    font-weight: 700;
+    width: 100%;
+}
+
+.calculateCustom {
+    width: 100%;
+    background: #f1f6f7;
+    color: #000000;
+    border: none;
+    border-radius: 18px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calculateCustom:hover {
+    background: rgb(138, 136, 136);
+    border: 1px solid black;
+}
+
+.calculatorResult {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    border: 2px dashed #5f5f5f;
+    height: 100px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    padding-left: 80px;
+}
